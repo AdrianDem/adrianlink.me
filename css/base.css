@@ -207,6 +207,10 @@ a:visited {
     color: var(--purple-11);
 }
 
+a[href] span {
+    color: inherit;
+}
+
 a:hover,
 a:focus-visible {
     color: var(--purple-12);
