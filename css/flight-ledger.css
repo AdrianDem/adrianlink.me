@@ -1,0 +1,38 @@
+@import url('./base.css');
+
+.flight-ledger {
+    width: min(100% - 32px, 880px);
+    margin: auto;
+    padding: 80px 0 48px;
+    text-align: center;
+}
+
+.flight-ledger h1 {
+    font-size: clamp(18px, 5vw, 42px);
+    line-height: 1.4;
+}
+
+.flight-ledger-status {
+    margin: 16px 0 24px;
+    font-size: clamp(11px, 2.4vw, 16px);
+    line-height: 1.8;
+}
+
+.flight-ledger img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--purple-a6);
+    border-radius: 12px;
+}
+
+.flight-ledger-home {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 14px 18px;
+    border: 1px solid var(--purple-a6);
+    border-radius: 8px;
+    background: var(--purple-surface);
+    font-size: 12px;
+    line-height: 1.5;
+}
