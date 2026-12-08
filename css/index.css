@@ -4,27 +4,28 @@
     text-align: left;
 }
 
-.page-gallery-column {
+.page-card-column {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 44px;
     width: 270px;
     min-width: 0;
 }
 
-.page-gallery-column .page-buttons {
+.page-card-column .page-buttons {
     width: 100%;
     overflow-wrap: anywhere;
 }
 
 @media screen and (max-width: 1024px) {
-    .page-gallery-column {
+    .page-card-column {
         width: 240px;
     }
 }
 
 @media screen and (max-width: 768px) {
-    .page-gallery-column {
+    .page-card-column {
+        gap: 24px;
         width: 100%;
     }
 }
